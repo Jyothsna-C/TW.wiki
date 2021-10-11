@@ -2,5 +2,8 @@
 ## This is my subtitle
 ### Adding table to Github
 
-|State| City|PinCode|
+|State| City | Zip |
 ---|---|---|
+
+| Karnataka | Bengalur | 560001 
+> * `` Maha'tra | Mumbai| 410001 |
